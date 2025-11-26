@@ -1,0 +1,156 @@
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Bootstrap -->
+  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css"
+    integrity="sha384-ggOyR0iXCbMQv3Xipma34MD+dH/1fQ784/j6cY/iJTQUOhcWr7x9JvoRxT2MZw1T" crossorigin="anonymous">
+  <title>Document</title>
+</head>
+
+<body>
+<style>
+  .page {
+    width: 100%;
+    min-width: 100%;
+    margin: 0;
+    padding: 0;
+  }
+
+  .page-inner div,
+  .page-inner font,
+  .page-inner p,
+  .page-inner span {
+    font-family: Roboto, sans-serif !important;
+    line-height: 3.174rem !important;
+    font-size: 1.672rem;
+  }
+  .ibr { padding: 2rem 1rem; } /* example */
+  .ibr .container {
+    display: flex;
+    gap: 1rem;
+    flex-direction: column;    /* stack on small screens */
+    justify-content: center;   /* center group */
+  }
+  .ibr .container > div {
+    flex: 1 1 0;               /* equal width columns when row */
+    text-align: center;
+  }
+
+  /* ≥576px: side-by-side */
+  @media (min-width: 576px) {
+    .ibr { padding: 4rem 2rem; }
+    .ibr .container { flex-direction: row; }
+  }
+
+  .ibr h1, .par h3, .impar h3{
+    color: #3f4359;
+    font-size: 36px;
+    text-align: center;
+  }
+
+  .impar h3{
+    color: #fdfdfd;
+    font-size: 36px;
+    text-align: center;
+  }
+
+  .ibr p, .par p, .impar p{
+    font-size: 18px;
+  }
+
+  .par li, .impar li{
+    font-size: 18px;
+  }
+
+  .par, .impar{
+    padding: 1rem 1rem;
+    margin-bottom: 0;
+    border-radius: .3rem;
+    min-height: 300px;
+    
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+
+  .par{
+    background-color: #88b5bf;
+  }
+  .impar{
+    background-color: #216570;
+    color: #fdfdfd;
+  }
+</style>
+<div class="ibr">
+  <h1>A IBR Rio Pequeno</h1>
+  <p>
+    A Igreja Batista em Rio Pequeno começou sua história em 1968. Os missionários norte-americanos Diniz e Marvin Fray, no intuito de abrir um novo trabalho, compraram um terreno, situado à Rua Angelim, 9. Com o auxílio da Igreja Batista Regular em Vila Lageado, o ponto de pregação se iniciou. Os irmãos Inácio Luiz, João Bravo e Elias Santos, realizavam visitas semanais nas casas de interessados em ouvir da Palavra de Deus e os primeiros cultos foram realizados na casa do irmão Alípio Oliveira.
+  </p>
+  <p>
+    Deus deu crescimento ao trabalho. As obras da construção de um prédio começaram e a inauguração aconteceu no mês de abril do ano seguinte, 1969, nesse endereço onde permanecemos por onze anos. A congregação foi organizada em igreja, no dia 26 de fevereiro de 1972.
+  </p>
+  <p>
+    O primeiro pastor da igreja foi o irmão Moisés Zurita (1974 e 1975). Em janeiro de 1977, o pastor Dorivaldo Soares assume a igreja, permanecendo até hoje.  No ano de 1982, a igreja se muda para o nosso endereço atual, na Av. Professor José Maria Alkmin, 70. A igreja continuou trabalhando e Deus deu o crescimento. Em 2003, o seminarista Filipe Soares assume parcialmente o ministério auxiliar, sendo consagrado ao ministério pastoral em junho de 2010.
+  </p>
+  <p>
+    Muitos passaram por nossa família e a cada domingo Deus tem enviado pessoas a se somarem a nós. Venha fazer parte dessa história!
+  </p>
+  <div class="container-fluid">
+    <div class="container">
+      <div class="row">
+
+        <div class="col-md-4">
+          <div class="par">
+            <!-- <div> -->
+              <h3>Missão, Visão e Valores</h3>
+              <p>
+                O que fundamenta nossa igreja?</br>O que vemos no nosso futuro.</br>Quais os valores que praticamos?
+              </p>
+            <!-- </div> -->
+            <a class="btn mat-button mat-button-base mat-primary btn-secondary"
+                href="https://ibrrp.org.br/pagina/149544/miss%C3%A3o-vis%C3%A3o-e-valores"
+                role="button">
+              saiba mais
+            </a>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="impar">
+            <!-- <div> -->
+              <h3>No que cremos?</h3>
+              <p>
+                O que cremos como Batistas?</br>De onde vem nossa doutrina e linha de prática?
+              </p>
+            <!-- </div> -->
+            <a class="btn mat-button mat-button-base mat-primary btn-secondary"
+              href="https://ibrrp.org.br/pagina/149546/no-que-cremos"
+              role="button">
+              saiba mais
+            </a>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="par">
+            <!-- <div> -->
+              <h3>Nossa Equipe</h3>
+              <p>
+                <a href="https://ibrrp.org.br/pagina/149548/equipe">Conheça</a>
+                nossos pastores e obreiros
+              </p>
+            <!-- </div> -->
+            <a class="btn mat-button mat-button-base mat-primary btn-secondary" 
+              href="https://ibrrp.org.br/pagina/149548/equipe"
+              role="button">
+              saiba mais
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</div>
+</body>
